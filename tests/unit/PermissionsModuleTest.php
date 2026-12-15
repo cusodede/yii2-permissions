@@ -71,7 +71,6 @@ class PermissionsModuleTest extends Unit {
 	public function testCacheDefault():void {
 		/* flush static storage variable */
 		$propertyReflection = new ReflectionProperty(PermissionsModule::class, '_cacheComponent');
-		$propertyReflection->setAccessible(true);
 		$propertyReflection->setValue(null);
 
 		Yii::$app->setModule('cache', [
@@ -90,7 +89,6 @@ class PermissionsModuleTest extends Unit {
 	public function testCacheOverride():void {
 		/* flush static storage variable */
 		$propertyReflection = new ReflectionProperty(PermissionsModule::class, '_cacheComponent');
-		$propertyReflection->setAccessible(true);
 		$propertyReflection->setValue(null);
 
 		Yii::$app->setModule('cache', [
